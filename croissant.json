@@ -126,7 +126,7 @@
       "description": "The citations table enriched with scholarly cross-links (125 rows).",
       "contentUrl": "https://raw.githubusercontent.com/yamius/ingredient-evidence-register/main/data/citations_enriched.csv",
       "encodingFormat": "text/csv",
-      "sha256": "3bc9b606da620bea4cf35a32abe2ff733e34a046cf639037b85c558fd4363e52"
+      "sha256": "64ca522dae56e5447bd73ee6c243152c7e1fbc48f2790f00c5f852ecb258ce86"
     },
     {
       "@type": "cr:FileObject",
